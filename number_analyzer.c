@@ -11,7 +11,7 @@ int main(){
         sum=sum+rem;
         rev=rev*10+rem;
         n=n/10;
-
+        
     }
     printf("Sum of digits: %d\n",sum);
     printf("Reverse of the number: %d\n",rev);
