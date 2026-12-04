@@ -2,7 +2,7 @@
 int main(){
     int  n,i,a,sum=0,rem;
     int rev=0,temp,count =0 , fact = 1;
-    printf("Enter a number:");
+    printf("Enter a numebr:");
     scanf("%d",&n);
     temp=n;
     printf("you enetered: %d\n",n);

@@ -1,5 +1,6 @@
 #include<stdio.h>
 int main(){
+    
     int arr[1000][1000],i,n,r,c,j;
     printf("Enter the number of rows and columns:");
     scanf("%d %d",&r,&c);
